@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solution Launcher</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="title">
+        <h1>Solutions</h1>
+        <span id="env" class="env"></span>
+      </div>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search name, unique name or publisher…" autocomplete="off" />
+        <select id="filter" aria-label="Filter by type">
+          <option value="all">All</option>
+          <option value="unmanaged">Unmanaged</option>
+          <option value="managed">Managed</option>
+        </select>
+        <button id="openAll" type="button" title="Open the Solutions page in Power Apps">Open solutions page</button>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="status" class="status" role="status"></div>
+      <table id="table" hidden>
+        <thead>
+          <tr>
+            <th data-sort="friendlyname">Display name</th>
+            <th data-sort="uniquename">Name</th>
+            <th data-sort="version">Version</th>
+            <th data-sort="publisher">Publisher</th>
+            <th data-sort="ismanaged">Type</th>
+            <th data-sort="modifiedon">Modified</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </main>
+
+    <footer id="count" class="count"></footer>
+
+    <script type="module" src="./src/app.ts"></script>
+  </body>
+</html>
