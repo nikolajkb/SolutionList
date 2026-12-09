@@ -30,8 +30,13 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "watch": "vite build --watch",
-    "validate": "pptb-validate"
+    "validate": "pptb-validate",
+    "finalize-package": "npm shrinkwrap"
   },
+  "files": [
+    "dist",
+    "npm-shrinkwrap.json"
+  ],
   "devDependencies": {
     "@pptb/types": "^1.2.8",
     "typescript": "^5.9.0",
