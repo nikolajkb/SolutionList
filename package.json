@@ -17,8 +17,9 @@
     "solutions"
   ],
   "configurations": {
-    "repository": "https://github.com/your-org/solution-launcher",
-    "readmeUrl": "https://raw.githubusercontent.com/your-org/solution-launcher/main/README.md"
+    "repository": "https://github.com/nikolajkb/SolutionList",
+    "readmeUrl": "https://raw.githubusercontent.com/nikolajkb/SolutionList/refs/heads/main/README.md",
+    "website": "https://github.com/nikolajkb/SolutionList"
   },
   "features": {
     "connections": 1,
