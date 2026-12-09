@@ -1,5 +1,5 @@
 {
-  "name": "@ewii/solution-list",
+  "name": "@nikolajkborg/solution-list",
   "version": "1.0.1",
   "displayName": "Solution List",
   "description": "Lists all solutions in the connected Dataverse environment and opens them in Power Apps (make.powerapps.com) with one click.",
